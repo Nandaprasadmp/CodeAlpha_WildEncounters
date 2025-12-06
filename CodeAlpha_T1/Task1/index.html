@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wild Encounters: A Global Wildlife Photography Gallery</title> 
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-brand">Wild Encounters</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery-main" data-tab-target="mammals">Mammals</a></li>
+            <li><a href="#gallery-main" data-tab-target="birds">Birds</a></li>
+            <li><a href="#gallery-main" data-tab-target="reptiles">Reptiles</a></li>
+            <li><a href="#gallery-main" data-tab-target="insects">Insects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-carousel">
+            <h1 class="main-heading">Wild Encounters: A Global Wildlife Photography Gallery</h1>
+            
+            <div class="carousel-container">
+                <div class="carousel-slide fade active" data-id="1">
+                    <img src="images/lion.jpg" alt="Absolute best image of a lion roaring at sunset.">
+                    <div class="carousel-caption">The King's Dominion</div>
+                </div>
+                <div class="carousel-slide fade" data-id="2">
+                    <img src="images/hummingbird.jpg" alt="Absolute best image of a hummingbird feeding mid-air.">
+                    <div class="carousel-caption">Tropical Jewels</div>
+                </div>
+                <div class="carousel-slide fade" data-id="3">
+                    <img src="images/chameleon.jpg" alt="Absolute best image of a chameleon changing color.">
+                    <div class="carousel-caption">Masters of Camouflage</div>
+                </div>
+                <div class="carousel-slide fade" data-id="4">
+                    <img src="images/Butterfly.jpg" alt="Absolute best image of a monarch butterfly on a flower.">
+                    <div class="carousel-caption">Macro Magic</div>
+                </div>
+                <a class="prev-slide" onclick="changeSlide(-1)">&#10094;</a>
+                <a class="next-slide" onclick="changeSlide(1)">&#10095;</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <h2>The Living Canvas</h2>
+                <p>Explore the untamed heart of the planet through the lens of a wildlife photographer. This gallery is a tribute to the raw beauty, complex behavior, and vital importance of Earth's diverse fauna. Journey into the wild, where every image tells a story of survival, elegance, and the delicate balance of nature. All images are high-resolution and captured ethically in their natural habitats.</p>
+            </div>
+        </section>
+
+        <section id="gallery-main" class="gallery-main-section">
+            <h2>The Untamed Beauty</h2>
+            
+            <div class="tab-controls">
+                <button class="tab-btn active" data-tab="mammals">Mammals</button>
+                <button class="tab-btn" data-tab="birds">Birds</button>
+                <button class="tab-btn" data-tab="reptiles">Reptiles & Amphibians</button>
+                <button class="tab-btn" data-tab="insects">Insects & Arthropods</button>
+            </div>
+
+            <div class="gallery-tabs">
+                
+                <div id="mammals" class="gallery-content active">
+                    <div class="gallery-item" data-name="Lion Roaring">
+                        <img src="images/mammals/lion.jpg" alt="A lion roaring at sunset.">
+                        <div class="item-caption">Lion Roaring</div>
+                    </div>
+                    <div class="gallery-item" data-name="Elephant and Calf">
+                        <img src="images/mammals/elephant.avif" alt="A mother elephant and calf.">
+                        <div class="item-caption">Elephant </div>
+                    </div>
+                    <div class="gallery-item" data-name="Snow Leopard">
+                        <img src="images/mammals/leopard.jpg" alt="A snow leopard stalking in a blizzard.">
+                        <div class="item-caption">Leopard</div>
+                    </div>
+                    <div class="gallery-item" data-name="Silverback Gorilla">
+                        <img src="images/mammals/gorilla.jpg" alt="A silverback gorilla resting.">
+                        <div class="item-caption">Gorilla</div>
+                    </div>
+                    <div class="gallery-item" data-name="Red Fox">
+                        <img src="images/mammals/fox.jpg" alt="A red fox hunting in snow.">
+                        <div class="item-caption">Fox</div>
+                    </div>
+                    <div class="gallery-item" data-name="Curious Giraffe">
+                        <img src="images/mammals/giraffe.jpg" alt="A curious giraffe close-up.">
+                        <div class="item-caption">Giraffe</div>
+                    </div>
+                    <div class="gallery-item" data-name="Bison Grazing">
+                        <img src="images/mammals/bison.webp" alt="A bison grazing at dawn.">
+                        <div class="item-caption">Bison</div>
+                    </div>
+                    <div class="gallery-item" data-name="Playful Otter">
+                        <img src="images/mammals/otter.jpg" alt="A playful otter in water.">
+                        <div class="item-caption">Otter</div>
+                    </div>
+                    <div class="gallery-item" data-name="Sloth Hanging">
+                        <img src="images/mammals/sloth.webp" alt="A sloth hanging from a branch.">
+                        <div class="item-caption">Sloth</div>
+                    </div>
+                    <div class="gallery-item" data-name="Running Zebra Herd">
+                        <img src="images/mammals/zebra.webp" alt="A running zebra herd.">
+                        <div class="item-caption">Zebra</div>
+                    </div>
+                </div>
+                
+                <div id="birds" class="gallery-content">
+                    <div class="gallery-item" data-name="Hummingbird Feeding">
+                        <img src="images/birds/hummingbird.jpg" alt="A hummingbird feeding mid-air.">
+                        <div class="item-caption">Humming Bird</div>
+                    </div>
+                    <div class="gallery-item" data-name="Owl Hunting">
+                        <img src="images/birds/owl.jpg" alt="An owl hunting at night.">
+                        <div class="item-caption">Owl</div>
+                    </div>
+                    <div class="gallery-item" data-name="Vibrant Macaw">
+                        <img src="images/birds/macaw.jpg" alt="A vibrant macaw in flight.">
+                        <div class="item-caption">Vibrant Macaw</div>
+                    </div>
+                    <div class="gallery-item" data-name="Eagle Perched">
+                        <img src="images/birds/eagle.jpg" alt="An eagle perched on a cliff.">
+                        <div class="item-caption">Eagle</div>
+                    </div>
+                    <div class="gallery-item" data-name="Penguin Huddle">
+                        <img src="images/birds/penguin.jpg" alt="A penguin huddle in Antarctica.">
+                        <div class="item-caption">Penguin</div>
+                    </div>
+                    <div class="gallery-item" data-name="Kingfisher Diving">
+                        <img src="images/birds/kingfisher.jpg" alt="A kingfisher diving for fish.">
+                        <div class="item-caption">Kingfisher</div>
+                    </div>
+                    <div class="gallery-item" data-name="Peacock Display">
+                        <img src="images/birds/peacock.jpg" alt="A peacock displaying its tail feathers.">
+                        <div class="item-caption">Peacock</div>
+                    </div>
+                    <div class="gallery-item" data-name="Flamingos Flock">
+                        <img src="images/birds/flamingo.jpg" alt="A flamingos flock at a lagoon.">
+                        <div class="item-caption">Flamingos</div>
+                    </div>
+                    <div class="gallery-item" data-name="Toco Toucan">
+                        <img src="images/birds/Toco Toucan.jpg" alt="A toco toucan in a rainforest.">
+                        <div class="item-caption">Toco Toucan</div>
+                    </div>
+                    <div class="gallery-item" data-name="Puffins on Rock">
+                        <img src="images/birds/puffins_rock.jpg" alt="Puffins on a rocky coast.">
+                        <div class="item-caption">Puffins on Coast</div>
+                    </div>
+                </div>
+
+                <div id="reptiles" class="gallery-content">
+                    <div class="gallery-item" data-name="Chameleon Changing">
+                        <img src="images/reptiles/Chameleon.jpg" alt="A chameleon changing color on a branch.">
+                        <div class="item-caption">Colour Shift (Madagascar)</div>
+                    </div>
+                    <div class="gallery-item" data-name="Anaconda Coiled">
+                        <img src="images/reptiles/anaconda.jpg" alt="An anaconda coiled around its prey.">
+                        <div class="item-caption">Anaconda</div>
+                    </div>
+                    <div class="gallery-item" data-name="Red-Eyed Tree Frog">
+                        <img src="images/reptiles/frog.jpg" alt="A red-eyed tree frog on a leaf.">
+                        <div class="item-caption">Frog</div>
+                    </div>
+                    <div class="gallery-item" data-name="Sea Turtle Swimming">
+                        <img src="images/reptiles/turtle.jpg" alt="A sea turtle swimming in clear water.">
+                        <div class="item-caption">Sea Turtle</div>
+                    </div>
+                    <div class="gallery-item" data-name="Crocodile Basking">
+                        <img src="images/reptiles/crocodile.jpeg" alt="A crocodile basking with its mouth open.">
+                        <div class="item-caption">Crocodile</div>
+                    </div>
+                    <div class="gallery-item" data-name="Desert Rattlesnake">
+                        <img src="images/reptiles/rattlesnake.jpg" alt="A desert rattlesnake coiled up.">
+                        <div class="item-caption">Desert Rattlesnake</div>
+                    </div>
+                    <div class="gallery-item" data-name="Gecko on Wall">
+                        <img src="images/reptiles/gecko.webp" alt="A gecko on a wall.">
+                        <div class="item-caption">Tokay Gecko</div>
+                    </div>
+                    <div class="gallery-item" data-name="Iguana Sunbathing">
+                        <img src="images/reptiles/iguana.jpg" alt="An iguana sunbathing.">
+                        <div class="item-caption">Iguana</div>
+                    </div>
+                    <div class="gallery-item" data-name="Salamander in Moss">
+                        <img src="images/reptiles/salamander.jpg" alt="A salamander in moss.">
+                        <div class="item-caption">Salamander</div>
+                    </div>
+                    <div class="gallery-item" data-name="Venomous Viper">
+                        <img src="images/reptiles/viper.jpg" alt="A venomous viper in camouflage.">
+                        <div class="item-caption">Venomous Viper</div>
+                    </div>
+                </div>
+                
+                <div id="insects" class="gallery-content">
+                    <div class="gallery-item" data-name="Monarch Butterfly">
+                        <img src="images/insects/butterfly.jpg" alt="A monarch butterfly on a flower.">
+                        <div class="item-caption">Butterfly</div>
+                    </div>
+                    <div class="gallery-item" data-name="Praying Mantis">
+                        <img src="images/insects/mantis.jpg" alt="A praying mantis stalking.">
+                        <div class="item-caption">Mantis</div>
+                    </div>
+                    <div class="gallery-item" data-name="Spider Web Dew">
+                        <img src="images/insects/spider.jpg" alt="A spider web covered in morning dew.">
+                        <div class="item-caption">Spider</div>
+                    </div>
+                    <div class="gallery-item" data-name="Bee Collecting Pollen">
+                        <img src="images/insects/bee.jpg" alt="A bee collecting pollen (close-up).">
+                        <div class="item-caption">Bee</div>
+                    </div>
+                    
+                    <div class="gallery-item" data-name="Colorful Beetle">
+                        <img src="images/insects/beetle.jpg" alt="A colorful beetle on bark.">
+                        <div class="item-caption">Beetle</div>
+                    </div>
+                    <div class="gallery-item" data-name="Ant Colony Marching">
+                        <img src="images/insects/ant.jpg" alt="An ant colony marching.">
+                        <div class="item-caption">Ant</div>
+                    </div>
+                    <div class="gallery-item" data-name="Caterpillar Eating">
+                        <img src="images/insects/caterpillar.jpg" alt="A caterpillar eating a leaf.">
+                        <div class="item-caption">Caterpillar</div>
+                    </div>
+                    <div class="gallery-item" data-name="Scorpion Night Shot">
+                        <img src="images/insects/scorpion.jpg" alt="A scorpion in the desert (night shot).">
+                        <div class="item-caption">Desert Scorpion</div>
+                    </div>
+                    <div class="gallery-item" data-name="Cicada Emerging">
+                        <img src="images/insects/cicada.jpg" alt="A cicada emerging from its shell.">
+                        <div class="item-caption">Cicada</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <p>For print inquiries or commissions, please reach out to Nanda Prasad.</p>
+        </section>
+
+    </main>
+
+    <div id="lightbox" class="lightbox-hidden">
+        <span class="lightbox-close">&times;</span>
+        
+        <button id="prev-btn" class="lightbox-nav-btn"><i class="fas fa-chevron-left"></i></button>
+        <button id="next-btn" class="lightbox-nav-btn"><i class="fas fa-chevron-right"></i></button>
+
+        <img id="lightbox-image" src="" alt="Enlarged Image">
+        <div id="lightbox-caption"></div>
+        
+        <div class="lightbox-actions">
+            <button class="action-btn share-btn"><i class="fas fa-share-alt"></i> Share</button>
+            <button class="action-btn download-btn"><i class="fas fa-download"></i> Download</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>&copy; 2025 Wild Encounters Photography. All Rights Reserved. | Captured Ethically.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
